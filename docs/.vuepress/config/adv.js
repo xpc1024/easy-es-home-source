@@ -10,18 +10,11 @@ module.exports = function advHtml() {
     `<a name="adv" class="none" href="https://easysearch.cn" target="_blank">
       <img className="no-zoom" height="60" width="224" src="/img/sponsor/easysearch-banner.png">
     </a>`,
-    `<a name="adv" class="none" href="https://www.doc-apis.com/" target="_blank">
-      <img className="no-zoom" height="60" width="224" src="/img/external/doc-apis.png">
-    </a>`,
-    `<a name="adv" class="none" href="https://www.mingdao.com?s=utm_67&utm_source=easy-es&utm_medium=banner&utm_campaign=IT%E7%BD%91%E7%AB%99&utm_content=IT%E8%B5%8B%E8%83%BD%E4%B8%9A%E5%8A%A1
-" target="_blank">
-       <img className="no-zoom" height="60" width="224" src="/img/sponsor/mingdao.jpg">
+    `<a name="adv" class="none" href="https://www.lcayun.com/?utm_source=easy_es&utm_medium=referral&utm_content=docs_cn" target="_blank">
+      <img className="no-zoom" height="60" width="224" src="/img/sponsor/lcy.jpg">
     </a>`,
     `<a name="adv" class="none" href="https://ai.haozcloud.com" target="_blank">
        <img className="no-zoom" height="60" width="224" src="/img/sponsor/hz-ai-banner.jpg">
-    </a>`,
-    `<a name="adv" class="none" href="http://www.yunchengxc.com" target="_blank">
-       <img className="no-zoom" height="60" width="224" src="/img/sponsor/yc.jpg">
     </a>`,
     `<a name="adv" class="none" href="https://fastbee.cn/" target="_blank">
       <img className="no-zoom" height="60" width="224" " src="/img/sponsor/fxwl.png">

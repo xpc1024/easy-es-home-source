@@ -42,7 +42,7 @@ module.exports = [
         text: '💞推荐', items: [
             {text: 'Doc-Apis', link: 'https://www.doc-apis.com/'},
             {text: '健身计划一键生成系统', link: 'https://gitee.com/easy-es/fit-plan'},
-            {text: '极氪汽车',link: '/pages/1a810c/'},
+            {text: 'hanflow',link: 'https://hanflow.icu/'},
             {text: 'Vuepress-theme-vdoing', link: 'https://doc.xugaoyi.com/'}
         ]
     },

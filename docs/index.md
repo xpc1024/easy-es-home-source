@@ -57,10 +57,10 @@ notices: # 可选的
   bgColor: '#FFB6C1'
   textColor: '#FFFFFF'  
 
-- name: 明道云零代码平台
-  desc: 快速响应业务需求, 从"IT背锅侠"变成"IT英雄"
-  avatar: /img/sponsor/mingdao-logo.jpg
-  link: https://www.mingdao.com?s=utm_67&utm_source=easy-es&utm_medium=banner&utm_campaign=IT%E7%BD%91%E7%AB%99&utm_content=IT%E8%B5%8B%E8%83%BD%E4%B8%9A%E5%8A%A1
+- name: 莱卡云
+  desc: 稳定可靠的云服务器、游戏服务器与全球 VPS...
+  avatar: /img/sponsor/lcy-logo.png
+  link: https://www.lcayun.com/?utm_source=easy_es&utm_medium=referral&utm_content=home_cn
   bgColor: '#1E90FF'
   textColor: '#FFFFFF'
 
